@@ -1,0 +1,22 @@
+strategi,waktu_s,vram_tensor_mb,vram_device_mb,gagal
+sekuensial GPU,0.98,357,635,1
+konkuren GPU (thread),0.99,509,677,1
+konkuren GPU teroptimasi,0.53,405,603,1
+konkuren GPU sadar VRAM,0.61,441,579,1
+paralel GPU (multiproses),12.56,,1639,1
+sekuensial CPU,29.07,,,1
+paralel CPU (multiproses),36.59,,,1
+sekuensial GPU,1.11,357,635,1
+konkuren GPU (thread),0.84,509,677,1
+konkuren GPU teroptimasi,0.45,294,525,1
+konkuren GPU sadar VRAM,0.6,457,591,1
+paralel GPU (multiproses),11.58,,1639,1
+sekuensial CPU,28.35,,,1
+paralel CPU (multiproses),35.98,,,1
+sekuensial GPU,0.96,357,635,1
+konkuren GPU (thread),0.86,509,731,1
+konkuren GPU teroptimasi,0.45,293,463,1
+konkuren GPU sadar VRAM,0.6,472,581,1
+paralel GPU (multiproses),11.33,,1021,1
+sekuensial CPU,28.75,,,1
+paralel CPU (multiproses),36.32,,,1
